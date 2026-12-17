@@ -1,0 +1,9 @@
+{
+  "id": "paseo-tritonai-usage",
+  "media": [],
+  "requirements": {
+    "paseo": ">=0.21.5"
+  },
+  "name": "TritonAI usage",
+  "description": "Shows the UCSD TritonAI API key budget and limits in Usage"
+}
