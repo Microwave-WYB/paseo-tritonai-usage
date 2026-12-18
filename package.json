@@ -4,6 +4,15 @@
   "description": "Shows the UCSD TritonAI API key budget and limits in Paseo Usage",
   "license": "MIT",
   "author": "Yibo Wei",
+  "keywords": ["paseo-plugin", "paseo", "tritonai", "ucsd"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Microwave-WYB/paseo-tritonai-usage.git"
+  },
+  "homepage": "https://github.com/Microwave-WYB/paseo-tritonai-usage#readme",
+  "bugs": {
+    "url": "https://github.com/Microwave-WYB/paseo-tritonai-usage/issues"
+  },
   "files": [
     "paseo-plugin.json",
     "OVERVIEW.md",
