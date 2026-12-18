@@ -1,6 +1,6 @@
 Shows the budget and limits of your UCSD TritonAI API key in Paseo Usage.
 
-The plugin adds a TritonAI source to Usage. Its card shows the key's budget window with the percent spent and the reset time, the spend against the budget in US dollars, and the key's requests-per-minute and parallel-request limits. Pi sessions that run on a `tritonai/` model also show the card in the agent popover.
+The plugin adds a TritonAI source to Usage. Its card shows one budget bar: the key's budget window with the percent spent and the reset time. Below it, detail lines give the spend against the budget in US dollars, and the key's requests-per-minute and parallel-request limits. Pi sessions that run on a `tritonai/` model also show the card in the agent popover.
 
 ## Setup
 

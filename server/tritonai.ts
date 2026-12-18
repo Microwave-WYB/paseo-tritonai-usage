@@ -54,6 +54,10 @@ export async function fetchTritonUsage(): Promise<UsageReport> {
   const info = keyInfo.parse(body.info ?? body);
   const usedPct = usedPctOf(info.spend, info.max_budget);
   const resetsAt = info.budget_reset_at ? new Date(info.budget_reset_at).toISOString() : null;
+  const spendValue =
+    info.max_budget === null
+      ? `$${info.spend.toFixed(2)} / no limit`
+      : `$${info.spend.toFixed(2)} / $${info.max_budget.toFixed(2)}`;
   return {
     status: "available",
     planLabel: "UCSD TritonAI",
@@ -68,19 +72,8 @@ export async function fetchTritonUsage(): Promise<UsageReport> {
         tone: toneFromUsedPct(usedPct),
       }),
     ],
-    balances: [
-      {
-        id: "spend",
-        label: "Spend",
-        shortLabel: "",
-        used: info.spend,
-        limit: info.max_budget,
-        remaining: info.max_budget === null ? null : info.max_budget - info.spend,
-        unit: "usd",
-        resetsAt,
-      },
-    ],
     details: [
+      { id: "spend", label: "Spend", value: spendValue },
       { id: "rpm", label: "Requests per minute", value: String(info.rpm_limit ?? "unlimited") },
       { id: "parallel", label: "Parallel requests", value: String(info.max_parallel_requests ?? "unlimited") },
     ],
