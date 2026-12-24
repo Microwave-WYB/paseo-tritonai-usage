@@ -14,9 +14,18 @@ Then set `TRITONAI_API_KEY` in the environment of the Paseo daemon and restart i
 
 ## Development
 
+With [mise](https://mise.jdx.dev), this installs the pinned Node version and the dependencies, then runs the type check and the unit tests:
+
+```sh
+mise run check
 ```
-npm install
+
+Without mise, use Node 24:
+
+```sh
+npm ci
 npm run typecheck
+npm test
 ```
 
 ## License
